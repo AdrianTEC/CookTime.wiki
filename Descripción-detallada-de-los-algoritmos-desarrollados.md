@@ -65,6 +65,46 @@ El algoritmo funciona de la siguiente manera, se empieza en la raíz del árbol 
 Figura 2: Representación gráfica de algoritmo de recomendación
 
 Precisamente por el esquema exponencial que tiene la amplificación de cantidad de nodos por seguridad ocupa un limitante, de otro modo el número de llamadas recursivas en el caso de un ABB de miles de usuarios balanceado correctamente sería el siguiente 4,8,16,32,64,128,256,512,102, siguiendo el orden 2 elevado a la x al punto donde la cantidad de llamadas recursivas es insostenible 
+A continuación se presenta un fragmento del código
+
+
+
+``
+private JSONArray lookForSome(String thing, NodoArbolBusqueda puntero,int cantidad,JSONArray respuesta)
+        {
+            if(cantidad>0)
+                {
+                    //si contiene lo que busco, o es igual, o tiene la primera letra....
+                    if (((Usuario) puntero.getElemento()).getNombre().equals(thing) || ((Usuario) 
+                         puntero.getElemento()).getNombreCompleto().contains(thing) )
+                           cantidad-=1;//lo añado a mi respuesta
+                            respuesta.add(new JSONManager(AlmacenDeEstructuras.getContexto()).convertToJSON(puntero.getElemento()));}
+
+                    //si estoy en un nodo que no contiene lo que busco
+                    else
+                        {int comparacion= thing.compareTo(((Usuario) puntero.getElemento()).getNombreCompleto());
+                            NodoArbolBusqueda newPuntero=puntero;              //COMPARO PARA DECIDIR PORQUÉ NODO ME IRÉ
+                            if(comparacion>1)
+                                {   if(puntero.getNodoDerecho()!=null){
+                                    newPuntero= puntero.getNodoDerecho();}
+                                }
+                            else
+                                {
+                                    if(puntero.getNodoIzquierdo()!=null){
+                                        newPuntero=puntero.getNodoIzquierdo();}
+                                }
+                            if(puntero!=null&&puntero!=newPuntero){
+                            return lookForSome(thing,newPuntero,cantidad,respuesta);}
+                            else {return respuesta;}
+
+
+                        }
+
+
+
+
+
+``
 
 
 ***
