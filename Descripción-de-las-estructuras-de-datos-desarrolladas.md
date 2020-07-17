@@ -48,8 +48,9 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
 
 
 
+`
+  private int factorBalance(NodoAVL<T> nodo) 
 
- `private int factorBalance(NodoAVL<T> nodo) 
     {
         int L = getProfundidad(nodo.getNodoIzquierdo());  //nodo izquierdo
 
