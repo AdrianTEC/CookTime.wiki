@@ -168,3 +168,9 @@ Cuando se quiere crear un usuario nuevo por ejemplo solamente el correo, contras
 
 
 ***
+
+
+***
+## Cliente
+***
+Cuando la aplicación inicia y se ingresa a la sección donde se encuentran el newsfeed y la visualización del perfil, la aplicación debe hacer la solicitud de un Json donde se encuentran los datos que se necesitan (las recetas, por ejemplo, en la newsfeed), finalmente la aplicacion se encarga de añadirlos a una lista y el Xamarin ya estaría configurado para que muestre esa lista como items que son objetos a los que se puede ingresar para conocer más detalles sobre cada una de las recetas, lo mismo ocurriría con la pestaña de perfil, solicita a el usuario su perfil para así poder ingresar a datos como su foto de perfil, luego la misma función de encarga de cargar la foto y el resto de la información que aparece en esta pestaña.
