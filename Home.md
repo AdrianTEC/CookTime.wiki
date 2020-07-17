@@ -1,1 +1,1 @@
-Welcome to the CookTime wiki!
+Para iniciar este proyecto se necesita Intellij, Tomcat 9.0.36, y VisualStudio con las librerías Newtonsoft y JSON Client, además de ingresar su IP en la clase MyIP
