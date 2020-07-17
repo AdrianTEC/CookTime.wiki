@@ -125,7 +125,8 @@ A continuación se presenta un fragmento del código
 ***
 Para poder guardar la información agregada, el servidor de TOMCAT guarda un compilado de un archivo.JSON que sirve para almacenar toda la información que necesitamos, cuando se realiza una inserción, o un eliminado en algún árbol inmediatamente se procede a guardarlo en el documento para que la próxima vez que se reinicie el servidor, esa información se pueda acceder, el documento contiene una serie de JSONarrays, que contienen desde usuarios, recetas o compañías, entre otras entonces, si se quiere agregar un usuario nuevo por ejemplo, el cambio debe hacerse en el árbol correspondiente, y luego una clase especializada llamada JSONManager es instanciada para recuperar el archivo.JSON, y poder editar los arrays que lo conforman.
 
-``
+````
+
               JSONParser parser = new JSONParser();
                 JSONObject newJson= (JSONObject) parser.parse(String.valueOf(parametrosLeidos));
 
@@ -156,7 +157,7 @@ Para poder guardar la información agregada, el servidor de TOMCAT guarda un com
         }
 
 
-``
+````
 
 
 
