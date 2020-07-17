@@ -49,13 +49,20 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
 
 `
 
- private int factorBalance(NodoAVL<T> nodo) {
+ private int factorBalance(NodoAVL<T> nodo) 
+    {
         int L = getProfundidad(nodo.getNodoIzquierdo());  //nodo izquierdo
+
         int R = getProfundidad(nodo.getNodoDerecho());  //nodo derecho
+
         if (L - R >= 2)     si (izquierdo menos derecho es mayor o igual que dos) el factor de balance es de menos 1
+
             return -1;
+
         else if (L - R <= -2)  si es menor que dos el factor de balance es 1
+
             return 1;
+
         return 0;
     }
 
