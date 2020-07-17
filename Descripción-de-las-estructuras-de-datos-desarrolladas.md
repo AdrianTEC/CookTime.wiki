@@ -21,6 +21,7 @@ el árbol empieza por asignar una raíz si esta se encuentra vacía, y posterior
 
 Véase en el método insert:
 ` 
+
        int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID); //porID es un boleano que indica si la busqueda será por ID o por nombre
 
             if (comparacion < 0) //si el producto de la comparación es menor que cero quiere decir que es menor
