@@ -47,9 +47,9 @@ Para la gestión de las recetas, este árbol es mucho más eficiente a la hora d
 Este árbol al agregar o eliminar una receta del árbol, revisa el factor de balance de cada nodo que recorre hasta llegar al lugar que corresponda. El factor de balance se obtiene al obtener la diferencia de la profundidad del nodo derecho y el nodo izquierdo del nodo. Si la diferencia está fuera del rango [-1, 1] significa que se requiere hacer una rotación derecha (si es menor que -1) o izquierda (si es mayor que 1).
 
 
-`
 
- private int factorBalance(NodoAVL<T> nodo) 
+
+ `private int factorBalance(NodoAVL<T> nodo) 
     {
         int L = getProfundidad(nodo.getNodoIzquierdo());  //nodo izquierdo
 
