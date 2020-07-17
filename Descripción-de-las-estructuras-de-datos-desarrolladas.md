@@ -48,7 +48,7 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
 
 
 
-`
+```
   private int factorBalance(NodoAVL<T> nodo) 
 
     {
@@ -67,7 +67,7 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
         return 0;
     }
 
-`
+```
 
 ## Árbol Splay
 
