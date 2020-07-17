@@ -82,7 +82,9 @@ Un árbol binario de búsqueda es el que utiliza el principio de localidad, lo q
 Para el acceso de las empresas se requiere saber cuales son las más visitadas para así facilitar la búsqueda de esa información
 
 ### ¿Cómo lo implementamos?
-Básicamente, cuando se agrega una nueva empresa el valor agregado va a ser la nueva raíz pero para ello primero se ingresa y se procede a realizar una serie de movimientos zig, zig-zag, o zig-zag, para que este valor agregado pase a ser la nueva raíz
+Siempre que se agrega una nueva empresa se realiza el método splay para que el valor agregado pase a ser la nueva raíz. El método splay realiza una serie de movimientos zig, zig-zag, o zig-zag (que básicamente son como las rotaciones del árbol AVL), hasta que este valor agregado pase a ser la nueva raíz
+
+
 
 
 
