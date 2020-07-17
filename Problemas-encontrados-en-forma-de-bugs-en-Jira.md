@@ -1,3 +1,5 @@
-- Incompatibilidad con el Tomcat
-- El despiche que tuvimos con Visual
-Al inicio, ninguno de los miembros pudo trabajar, esto fue dado el hecho de que ninguno pudo instalar correctamente el Tomcat, entonces no podíamos empezar a trabajar con el archivo Json, la razon era dado el hecho que el Tomcat estaba generando incompatibilidad con el Windows, finalmente se encontro la solucion  
+Problemas:
+
+Al inicio ninguno de los miembros del grupo pudo trabajar con Tomcat dados los problemas de incompatibilidad que nos estaba generando, finalmente después de un largo periodo de intentar solucionar se pudo llegar a una solución pero la cantidad de tiempo restante para hacer el proyecto era bastante reducida y eso generó problemas para todo el grupo.
+
+Otro problema que sucedió durante este periodo fue el hecho de que un compañero no pudo trabajar directamente en la parte de la aplicación (cliente), la razón era que no podía compilar el proyecto y por ende no podía enviarlo al celular para comprobar que todo funcionara correctamente, este problema no se limitaba solamente a fallar con el celular sino que aunque usara la opción del emulador le seguía generando errores que no permitían una correcta compilación, finalmente se centró en la parte del servidor y cuando podía ayudaba a los que trabajaban en Visual por medio de dar ideas para encontrar soluciones.
