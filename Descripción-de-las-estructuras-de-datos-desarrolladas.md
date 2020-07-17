@@ -69,8 +69,17 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
 
 ```
 
+***
+
 ## Árbol Splay
 
-Árbol binario de búsqueda que utiliza el principio de localidad, lo que significa que hace que el último nodo que fue accesado pase a ser la raíz, ya sea en una inserción, eliminación o búsqueda de un nodo.
+***
+
+## ¿Qué es?
+Un árbol binario de búsqueda es el que utiliza el principio de localidad, lo que significa que hace que el último nodo que fue accesado pase a ser la raíz, ya sea en una inserción, eliminación o búsqueda de un nodo.
+## ¿Por qué lo implementamos?
+Para el acceso de las empresas se requiere saber cuales son las más visitadas para así facilitar la búsqueda de esa información
+## ¿Cómo lo implementamos?
+
 
 
