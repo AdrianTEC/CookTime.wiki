@@ -75,9 +75,9 @@ A continuación se presenta un fragmento del código
 
 
 
-``
-private JSONArray lookForSome(String thing, NodoArbolBusqueda puntero,int cantidad,JSONArray respuesta)
-        {
+````````
+   private JSONArray lookForSome(String thing, NodoArbolBusqueda puntero,int cantidad,JSONArray respuesta){
+
             if(cantidad>0)
                 {
                     //si contiene lo que busco, o es igual, o tiene la primera letra....
@@ -87,6 +87,7 @@ private JSONArray lookForSome(String thing, NodoArbolBusqueda puntero,int cantid
                             respuesta.add(new JSONManager(AlmacenDeEstructuras.getContexto()).convertToJSON(puntero.getElemento()));}
 
                     //si estoy en un nodo que no contiene lo que busco
+
                     else
                         {int comparacion= thing.compareTo(((Usuario) puntero.getElemento()).getNombreCompleto());
                             NodoArbolBusqueda newPuntero=puntero;              //COMPARO PARA DECIDIR PORQUÉ NODO ME IRÉ
@@ -108,9 +109,9 @@ private JSONArray lookForSome(String thing, NodoArbolBusqueda puntero,int cantid
 
 
 
+````````
 
 
-``
 
 
 ***
