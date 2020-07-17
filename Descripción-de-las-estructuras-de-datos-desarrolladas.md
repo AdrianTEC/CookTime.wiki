@@ -112,7 +112,7 @@ Ejemplo de inserción:
         return true;
     }
 ```
-Versión simplificada de splay (rotación derecha);
+Versión simplificada de splay (rotación derecha):
 ```
     private void splay(T element) {
         while(true) {
