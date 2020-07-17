@@ -123,8 +123,44 @@ A continuación se presenta un fragmento del código
 ***
 ## Guardado de información
 ***
+Para poder guardar la información agregada, el servidor de TOMCAT guarda un compilado de un archivo.JSON que sirve para almacenar toda la información que necesitamos, cuando se realiza una inserción, o un eliminado en algún árbol inmediatamente se procede a guardarlo en el documento para que la próxima vez que se reinicie el servidor, esa información se pueda acceder, el documento contiene una serie de JSONarrays, que contienen desde usuarios, recetas o compañías, entre otras entonces, si se quiere agregar un usuario nuevo por ejemplo, el cambio debe hacerse en el árbol correspondiente, y luego una clase especializada llamada JSONManager es instanciada para recuperar el archivo.JSON, y poder editar los arrays que lo conforman.
+
+``
+              JSONParser parser = new JSONParser();
+                JSONObject newJson= (JSONObject) parser.parse(String.valueOf(parametrosLeidos));
+
+                //verifico que usuario tiene lo minimo para ingresar
+
+                if(newJson.get("nombre") != null && newJson.get("contrasena")!=null &&newJson.get("edad")!=null && newJson.get("correo")!=null&& newJson.get("apellido1")!=null&&newJson.get("apellido2")!=null)
+                    {   //Creo un nuevo usuario
+
+                        Usuario nuevoUsuario= new Usuario(newJson);  //se crea un usuario a partir de la info brindada
+                        AlmacenDeEstructuras.getUsers().insert( nuevoUsuario,false);  //se añade al ABB
+
+                        //Agrego esos JSON al JSONFILE
+                        manager.addToArray("Users",newJson);   //se pide el array "Users" y se le inserta el newJSON
+                        manager.saveJSONfile();
 
 
+***
+
+    public void saveJSONfile()
+        {
+            try {
+                FileWriter escritor= new FileWriter(datafile);
+                escritor.write(jsonObject.toJSONString());
+                escritor.flush();
+                escritor.close();
+            }catch (Exception ignored){}
+
+        }
+
+
+``
+
+
+
+Cuando se quiere crear un usuario nuevo por ejemplo solamente el correo, contraseña nombre y apellidos son necesarios, pero un Usuario requiere de un perfil, id, y otras cosas, entonces para automatizar el agregado de estos componentes al JSON, se convierten los parámetros adquiridos del método POST (los cuales contienen los parámetros especificados en la línea anterior) a un objeto de la clase Usuario, al hacer esto se generan inmediatamente los atributos faltantes, entonces por último se devuelve el usuario creado a su forma de JSON gracias al método ConverToJSON() de JSONManager, y se agregan al array, por último se salva el documento formando un JSONObject  conformado por todos sus arrays y escribiendo sobre el texto.
 
 
 
