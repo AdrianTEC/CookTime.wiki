@@ -19,15 +19,13 @@ Inicialmente se planeó el uso de árbol para elementos genéricos, pero debido 
 el árbol empieza por asignar una raíz si esta se encuentra vacía, y posteriormente ingresa valores desde un JSONArray comparando si este valor es mayor o 
  menor al contenido por la raíz, de ser mayor, irá al hijo derecho y si no existe lo crea, de igual manera realiza lo mismo si es menor. Implementamos dos tipos de árboles binarios, uno ordenado según el nombre de los usuarios y otro según su ID (número de identificación único)
 
-
-
-`
-       
-            int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID);
-            if (comparacion < 0)
+Véase en el método insert:
+` 
+       int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID); //porID es un boleano que indica si la busqueda será por ID o por nombre
+            if (comparacion < 0) //si el producto de la comparación es menor que cero quiere decir que es menor
                 {
                     nodo.setNodoIzquierdo(insert(elemento, nodo.getNodoIzquierdo(),porID));}
-            else if (comparacion > 0)
+            else if (comparacion > 0) //si es mayor que cero quiere decir que el valor es mayor, por lo tanto irá al nodo derecho
                 {
                     nodo.setNodoDerecho(insert(elemento, nodo.getNodoDerecho(),porID));}
 `
