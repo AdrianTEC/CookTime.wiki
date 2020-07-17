@@ -21,25 +21,16 @@ el árbol empieza por asignar una raíz si esta se encuentra vacía, y posterior
 
 
 
-`private NodoArbolBusqueda<T> insert(Usuario elemento, NodoArbolBusqueda<T> nodo,boolean porID) {
-        if (nodo == null) {
-            return new NodoArbolBusqueda<T>((T) elemento);}
-        if(!porID)
-        {   int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID);
+`
+       
+            int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID);
             if (comparacion < 0)
                 {
                     nodo.setNodoIzquierdo(insert(elemento, nodo.getNodoIzquierdo(),porID));}
             else if (comparacion > 0)
                 {
                     nodo.setNodoDerecho(insert(elemento, nodo.getNodoDerecho(),porID));}
-        }
-        else
-            {       int comp=Integer.parseInt(  ((Usuario)nodo.getElemento()).getId()    );
-                if(Integer.parseInt(elemento.getId())>comp )
-                    {
-                        nodo.setNodoDerecho(insert(elemento, nodo.getNodoDerecho(),porID));}
-                else {
-                    nodo.setNodoIzquierdo(insert(elemento, nodo.getNodoIzquierdo(),porID));}}`
+`
 
 ***
 ## Árbol AVL
