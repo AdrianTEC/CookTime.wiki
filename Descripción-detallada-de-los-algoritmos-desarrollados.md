@@ -29,8 +29,10 @@ public class UsersServlet extends HttpServlet {...  Hereda de HTTPServlet  ``
 Las tareas están denominadas por los verbos HTTP que son, entre mucho más: Get, Post, Put, la llamada  a los métodos get usualmente es para pedir alguna información en específico, los post, para agregar algo nuevo, los put pueden servir tanto para agregar nueva información como para remplazar ya existente.   Una vez el servlet haya cumplido su tarea, si la petición incluye retornar algo, le pide a AlmacenDeEstructuras la cual es una clase que **aplica el patrón de diseño singleton** por el árbol que contiene dicha información para posteriormente pasarle las indicaciones de la consulta para que este le retorne finalmente un archivo JSON
 
 
-````
+``````
+
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws IOException  //acá llegan las peticiones GET
+
         {
            if(req.getParameter("Nombre")!=null)          //accede a parámetro de la petición//
             {                                             //en este caso se pide por un usuario en específico
@@ -49,7 +51,7 @@ Las tareas están denominadas por los verbos HTTP que son, entre mucho más: Get
 
 
 
-````
+``````
 
 
 ***
