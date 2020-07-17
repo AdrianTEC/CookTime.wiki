@@ -6,7 +6,7 @@ El sistema de cliente y servidor fue implementado por medio de la arquitectura R
 
 ***
 
-# ¿Cómo se implementó?
+### ¿Cómo se implementó?
 
 ***
 
