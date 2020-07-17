@@ -49,7 +49,16 @@ En este proyecto se aprendieron las siguientes cosas:
 47. Se aprendió realizar búsqueda de elementos mediante un entry en el app.
 48. Se aprendió a mostrar toda clase de información guardada en los Json y solicitada mediante el servido en el app.
 49. Se aprendió a crear diferentes tipos de ventanas y clases en la app para el manejo de la información y objetos necesarios para el funcionamiento de esta.
-50. Se aprendió a hacer una app móvil completamente funcional que se comunita con un servidor para manejar información.
+50. Se aprendió a hacer una app móvil completamente funcional que se comunica con un servidor para manejar información.
 
 
 _**Recomendaciones**_
+
+1. Se recomienda investigar de antemano un poco más sobre los programas que se van a utilizar en el proyecto, ya que el poco conocimiento sobre estos puede ocasionar ciertos problemas de entendimiento y estructurales que pueden afectar el tiempo y el producto final del proyecto.
+2. Se recomienda que todos los miembros que van a participar en el proyecto tengan claro con que programa se va a manejar git para el manejo de versiones del proyecto, y que todos entiendan claramente como funcionan todas sus opciones antes de iniciar el proyecto.
+3. Se recomienda estar seguro de las especificaciones de los programas a utilizar y la capacidad de las computadoras para ejecutarlos, ya que puede ocasionar ciertas incompatibilidades con el proyecto que pueda resultar en un atraso de tiempo muy importante.
+4. Se recomienda realizar reuniones con todos los miembros lo más seguidas posibles, para estar al tanto de que están haciendo cada uno y como está el proyecto en general.
+5. Se recomienda dividir el proyecto y las tareas asignadas de manera equitativa, para que el proyecto pueda avanzar de manera progresiva por igual para todos los miembros del grupo.
+6. Se recomienda ponerse de acuerdo a lo hora de hacer nuevos branches y de utilizar diferentes versiones del proyecto para no crear incompatibilidades del mismo y evitar cualquier tipo de conflictos con el programa de manejo de versiones.
+7. Se recomienda dividir las tareas de cada miembro tal que cada uno se pueda especializar en algo para que se pueda avanzar más rápido en el proyecto, pero que también puedan aprender sobre otras áreas que les permitan entender y trabajar en cualquier parte del proyecto.
+8. Se recomienda 
