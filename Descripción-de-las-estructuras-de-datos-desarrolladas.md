@@ -14,8 +14,4 @@ Al agregar o eliminar un nodo del árbol, revisa el factor de balance de cada no
 
 Árbol binario de búsqueda que utiliza el principio de localidad, lo que significa que hace que el último nodo que fue accesado pase a ser la raíz, ya sea en una inserción, eliminación o búsqueda de un nodo.
 
-# Estructuras de datos lineales
 
-## Lista Simple
-
-La única estructura de datos lineal que se utiliza en el proyecto. Guarda una serie de elementos en nodos, con cada nodo guardando una referencia hacia el siguiente.
