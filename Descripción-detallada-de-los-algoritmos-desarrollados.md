@@ -56,8 +56,15 @@ Las tareas están denominadas por los verbos HTTP que son, entre mucho más: Get
 ## Recomendaciones
 ***
 
+Como se debían realizar recomendaciones por una búsqueda se tenían que contemplar las enormes posibilidades de relación entre la búsqueda y los items buscados, por lo tanto se ideó un algoritmo de búsqueda que permite retornar de uno a muchos usuarios o recetas que tengan relación con la búsqueda.
+El algoritmo funciona de la siguiente manera, se empieza en la raíz del árbol y se recorre realizando comparaciones normales hasta encontrar a un item que tenga relación con lo buscado, si es que lo hay, cuando por fin lo encuentra lo agrega a la respuesta (JSONArray) y pregunta a sus hijos, ¿ustedes contienen esto? (el objeto a buscar) si es así, llama por recursividad de pila a analizar los nodos siguientes.
 
 
+
+![](https://github.com/AdrianTEC/CookTime/blob/master/dia2g.png)
+Figura 2: Representación gráfica de algoritmo de recomendación
+
+Precisamente por el esquema exponencial que tiene la amplificación de cantidad de nodos por seguridad ocupa un limitante, de otro modo el número de llamadas recursivas en el caso de un ABB de miles de usuarios balanceado correctamente sería el siguiente 4,8,16,32,64,128,256,512,102, siguiendo el orden 2 elevado a la x al punto donde la cantidad de llamadas recursivas es insostenible 
 
 
 ***
