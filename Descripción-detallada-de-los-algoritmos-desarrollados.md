@@ -31,14 +31,18 @@ Las tareas están denominadas por los verbos HTTP que son, entre mucho más: Get
 
 
 
-   `` protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws IOException  //acá llegan las peticiones GET
+   ``
+ protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws IOException  //acá llegan las peticiones GET
 
         {
            if(req.getParameter("Nombre")!=null)          //accede a parámetro de la petición//
+
             {                                             //en este caso se pide por un usuario en específico
                 resp.getWriter().write(AlmacenDeEstructuras.getUsers().lookForSome(req.getParameter("Nombre"), 15).toJSONString()); //escribe respuesta
             }
+
            else
+
                 {
                     GeneralServlet x= new GeneralServlet();        //en este caso pide por todos los usuarios, entonces general servlet es capaz de 
                                                                     //retornarle facilmente todo el JSONArray
