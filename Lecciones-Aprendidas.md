@@ -61,4 +61,6 @@ _**Recomendaciones**_
 5. Se recomienda dividir el proyecto y las tareas asignadas de manera equitativa, para que el proyecto pueda avanzar de manera progresiva por igual para todos los miembros del grupo.
 6. Se recomienda ponerse de acuerdo a lo hora de hacer nuevos branches y de utilizar diferentes versiones del proyecto para no crear incompatibilidades del mismo y evitar cualquier tipo de conflictos con el programa de manejo de versiones.
 7. Se recomienda dividir las tareas de cada miembro tal que cada uno se pueda especializar en algo para que se pueda avanzar más rápido en el proyecto, pero que también puedan aprender sobre otras áreas que les permitan entender y trabajar en cualquier parte del proyecto.
-8. Se recomienda 
+8. Se recomienda que cada miembro del equipo pueda investigar por su propia cuenta sobre cada programa y lenguaje a utilizar para que cuando se le tenga que asignar alguna tarea durante el desarrollo no tenga que perder mucho tiempo en ver como se utiliza cierto programa o como se escribe en cierto lenguaje.
+9. Se recomienda utilizar Jira de una manera más efectiva donde se muestren la totalidad de las tareas que se realizan en el proyecto para llevar un mejor manejo de este y evitar cualquier contratiempo.
+10. Se recomienda utilizar Jira para añadir cualquier problema con el proyecto o algún programa que se este utilizando y que este persista durante algún tiempo, y que el problema se añada como bug, para tener un buen seguimiento de todos los problemas y cuales se tiene que solucionar o están pendientes por solucionar.
