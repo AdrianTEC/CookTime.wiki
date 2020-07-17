@@ -30,12 +30,26 @@ En este proyecto se aprendieron las siguientes cosas:
 28. Se aprendió a poner botones en una página web.
 29. Se aprendió a hacer que un botón realice una función en específico.
 30. Se aprendió sobre layouts utilizados para diseñar páginas web.
-31. Se aprendió a instalar y crear un nuevo proyecto en Visual Studio. 
+31. Se aprendió a instalar y crear un nuevo proyecto en Visual Studio.
+32. Se aprendió a crear un proyecto especializado en Xamarin Forms para la creación de una app para teléfono.
+33. Se aprendió sobre el lenguajer de Xamarin.
+34. Se aprendió sobre el lenguaje C#.
+35. Se aprendió a poner diferentes objetos como labels, entrys, botones y otros en la app.
+36. Se aprendió sobre diferentes layouts para diseñar la app móvil.
+37. Se aprendió sobre como funcionan los toolbars, content page y otras estructuras que conforman una ventana en específico de la app.
+38. Se aprendió a modificar tipos de letras, colores, tamaños en cualquier objeto en la app.
+39. Se aprendió a que la app se comunicara con el servidor local.
+40. Se aprendió a que la app pueda buscar y verificar información del servidor.
+41. Se aprendió a que la app pueda modificar información de los archivos Json.
+42. Se aprendió a hacer un sistema de registro y de inició de sesión de usuarios utilizando contraseña.
+43. Se aprendió a que la app mostrara una lista completa de elementos en una ventana.
+44. Se aprendió a enseñar información de un usuario en específico cuando este se logea en la app.
+45. Se aprendió a simular la aplicación móvil en la computadora.
+46. Se aprendió a utilizar el celular para realizar pruebas de la app.
+47. Se aprendió realizar búsqueda de elementos mediante un entry en el app.
+48. Se aprendió a mostrar toda clase de información guardada en los Json y solicitada mediante el servido en el app.
+49. Se aprendió a crear diferentes tipos de ventanas y clases en la app para el manejo de la información y objetos necesarios para el funcionamiento de esta.
+50. Se aprendió a hacer una app móvil completamente funcional que se comunita con un servidor para manejar información.
 
 
-
-7. Se aprendio a configurar Xamarin para la creacion de aplicaciones android y IOS.
-8. Se aprendio a crear ventanas en xamarin.
-9. Se aprendio a mostrar contenido, tal como: Labels, Entrys e Imagenes en xamarin.
-10. Se aprendio a mostrar una lista con contenido en una pantalla de xamarin.
-11. 
+_**Recomendaciones**_
