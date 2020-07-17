@@ -35,9 +35,30 @@ Véase en el método insert:
 ***
 ## Árbol AVL
 ***
-Árbol binario de búsqueda que siempre está balanceado, lo que significa que sus nodos hoja (nodos  sin hijos) solo pueden estar a un nivel de diferencia (por ejemplo, si la altura del árbol es 6, solo pueden haber nodos hoja en los niveles 5 y 6).
+## ¿Qué es?
+Un árbol binario de búsqueda es el que se balancea según el ingreso de sus nuevos nodos, lo que le da la cualidad de siempre estar balanceado, lo que significa que sus nodos hoja (nodos  sin hijos) solo pueden estar a un nivel de diferencia  máximo (por ejemplo, si la altura del árbol es 6, solo pueden haber nodos hoja en los niveles 5 y 6).
 
-Al agregar o eliminar un nodo del árbol, revisa el factor de balance de cada nodo que recorre hasta llegar al lugar que corresponda. El factor de balance se obtiene al obtener la diferencia de la profundidad del nodo derecho y el nodo izquierdo del nodo. Si la diferencia está fuera del rango [-1, 1] significa que se requiere hacer una rotación derecha (si es menor que -1) o izquierda (si es mayor que 1).
+
+## ¿Porqué la implementamos?
+
+Para la gestión de las recetas, este árbol es mucho más eficiente a la hora de realizar búsquedas
+
+## ¿Cómo lo implementamos?
+Este árbol al agregar o eliminar una receta del árbol, revisa el factor de balance de cada nodo que recorre hasta llegar al lugar que corresponda. El factor de balance se obtiene al obtener la diferencia de la profundidad del nodo derecho y el nodo izquierdo del nodo. Si la diferencia está fuera del rango [-1, 1] significa que se requiere hacer una rotación derecha (si es menor que -1) o izquierda (si es mayor que 1).
+
+
+`
+private int factorBalance(NodoAVL<T> nodo) {
+        int L = getProfundidad(nodo.getNodoIzquierdo());  //nodo izquierdo
+        int R = getProfundidad(nodo.getNodoDerecho());  //nodo derecho
+        if (L - R >= 2)     si (izquierdo menos derecho es mayor o igual que dos) el factor de balance es de menos 1
+            return -1;
+        else if (L - R <= -2)  si es menor que dos el factor de balance es 1
+            return 1;
+        return 0;
+    }
+
+`
 
 ## Árbol Splay
 
