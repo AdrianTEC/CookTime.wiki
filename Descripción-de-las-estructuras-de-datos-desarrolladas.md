@@ -9,10 +9,10 @@ A continuación se encuentra la descripción de las estructuras de datos impleme
 ## ¿Qué es?
 Un árbol binario de búsqueda(ABB) es una estructura de datos donde cada nodo tiene máximo dos hijos: el de la izquierda (que es menor que el padre) y el de la derecha (mayor que el padre). Los demás árboles son variaciones de este, con diferentes propiedades adicionales que acomodan al árbol en maneras particulares. Este no tiene ninguna condición de ordenamiento. Por lo cual pueden darse situaciones de desequilibrio por el posicionamiento de los valores del árbol.
 
-##¿Porqué la implementamos?
+## ¿Porqué la implementamos?
 Para la gestión de usuarios es necesario encontrar una forma más eficiente para encontrar a los usuarios y retornarlos
 
-##¿Cómo lo implementamos?
+## ¿Cómo lo implementamos?
 Primeramente hay que definir que se crearon los datos que componen al árbol, sus nodos, se crearon los Nodos binarios de búsqueda, estos poseen una sección que contiene un elemento y también tiene dos espacios para otros nodos.
 
 Inicialmente se planeó el uso de árbol para elementos genéricos, pero debido a problemas en la implementación se limitó su uso a Usuarios únicamente,
