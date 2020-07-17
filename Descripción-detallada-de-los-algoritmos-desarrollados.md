@@ -10,5 +10,7 @@ El sistema de cliente y servidor fue implementado por medio de la arquitectura R
 
 ***
 
-En dos partes, la fundamental que es el servidor, capaz de recibir peticiones, por medio de los métodos HTTP (get, post, put) y el cliente capaz de enviar estas solicitudes con parámetros e información
+En dos partes, la fundamental que es el servidor, capaz de recibir peticiones, por medio de los métodos HTTP (get, post, put) y el cliente capaz de enviar estas solicitudes con parámetros e información, el módulo del servidor está diseñada en el lenguaje de programación Java, y el cliente en c#.
+El servidor está sostenido por un servidor local de APACHE TOMCAT lo cual permite que el usuario se pueda conectar al servidor por medio de una URL
+
 
