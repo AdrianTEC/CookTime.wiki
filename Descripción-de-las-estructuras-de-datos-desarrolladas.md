@@ -84,9 +84,53 @@ Para el acceso de las empresas se requiere saber cuales son las más visitadas p
 ### ¿Cómo lo implementamos?
 Siempre que se agrega una nueva empresa se realiza el método splay para que el valor agregado pase a ser la nueva raíz. El método splay realiza una serie de movimientos zig, zig-zag, o zig-zag (que básicamente son como las rotaciones del árbol AVL), hasta que este valor agregado pase a ser la nueva raíz
 
+Ejemplo de inserción:
+```
+    public boolean insert(T element) {
+        if (raiz == null) {
+            raiz = new NodoArbolBusqueda<T>(element);
+            return true;
+        }
+        splay(element);
 
+        final int comparacion = element.compareTo(raiz.getElemento());
+        if (comparacion == 0) {
+            return false;
+        }
 
+        NodoArbolBusqueda<T> nodoNuevo = new NodoArbolBusqueda<T>(element);
+        if (comparacion < 0) {
+            nodoNuevo.setNodoIzquierdo(raiz.getNodoIzquierdo());
+            nodoNuevo.setNodoDerecho(raiz);
+            raiz.setNodoIzquierdo(null);
+        } else {
+            nodoNuevo.setNodoDerecho(raiz.getNodoDerecho());
+            nodoNuevo.setNodoIzquierdo(raiz);
+            raiz.setNodoDerecho(null);
+        }
+        raiz = nodoNuevo;
+        return true;
+    }
+```
+Versión simplificada de splay (rotación derecha);
+```
+    private void splay(T element) {
+        while(true) {
+                if (element.compareTo(nuevaRaiz.getNodoIzquierdo().getElemento()) < 0) {
+                    temp = nuevaRaiz.getNodoIzquierdo();
+                    nuevaRaiz.setNodoIzquierdo(temp.getNodoDerecho());
+                    temp.setNodoDerecho(nuevaRaiz);
+                    nuevaRaiz = temp;
+                    if (nuevaRaiz.getNodoIzquierdo() == null) {
+                        break;
+                    }
+                }
 
-
-
-
+        }
+        hijoIzquierdo.setNodoDerecho(nuevaRaiz.getNodoIzquierdo());
+        hijoDerecho.setNodoIzquierdo(nuevaRaiz.getNodoDerecho());
+        nuevaRaiz.setNodoIzquierdo(aux.getNodoDerecho());
+        nuevaRaiz.setNodoDerecho(aux.getNodoIzquierdo());
+        raiz = nuevaRaiz;
+    }
+```
