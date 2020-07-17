@@ -1,0 +1,2 @@
+- Incompatiblidad con el Tomcat
+- El despiche que tuvimos con Visual
