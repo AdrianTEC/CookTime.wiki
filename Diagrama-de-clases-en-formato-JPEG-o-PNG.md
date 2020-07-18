@@ -1,1 +1,1 @@
-s
+![](https://github.com/AdrianTEC/CookTime/blob/master/diagrama%20de%20clases.png)
