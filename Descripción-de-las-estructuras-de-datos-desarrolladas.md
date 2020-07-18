@@ -20,7 +20,6 @@ el árbol empieza por asignar una raíz si esta se encuentra vacía, y posterior
  menor al contenido por la raíz, de ser mayor, irá al hijo derecho y si no existe lo crea, de igual manera realiza lo mismo si es menor. Implementamos dos tipos de árboles binarios, uno ordenado según el nombre de los usuarios y otro según su ID (número de identificación único)
 
 Véase en el método insert:
-` 
 
        int comparacion = elemento.compareTo((Usuario) nodo.getElemento(),porID); //porID es un boleano que indica si la busqueda será por ID o por nombre
 
@@ -31,6 +30,9 @@ Véase en el método insert:
                 {
                     nodo.setNodoDerecho(insert(elemento, nodo.getNodoDerecho(),porID));}
 `
+
+(Basado en las presentaciones vistas en clase)
+
 
 ***
 # Árbol AVL
@@ -68,6 +70,8 @@ Este árbol al agregar o eliminar una receta del árbol, revisa el factor de bal
     }
 
 ```
+
+[Referencia](https://gist.github.com/antonio081014/5939018)
 
 ***
 
@@ -134,3 +138,5 @@ Versión simplificada de splay (rotación derecha):
         raiz = nuevaRaiz;
     }
 ```
+
+[Referencia](https://github.com/cpdomina/SplayTree/blob/master/core/src/net/cpdomina/splaytree/SplayTree.java)
